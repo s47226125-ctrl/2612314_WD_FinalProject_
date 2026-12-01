@@ -1,0 +1,592 @@
+
+/* --------------------------------
+   1. COLOUR PALETTE AND BASE STYLES
+----------------------------------- */
+
+:root {
+    --cream: #F8F5F0;
+    --beige: #E9DED2;
+    --cocoa: #694638;
+    --espresso: #3B2924;
+    --dusty-rose: #C58F88;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--cocoa);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    color: var(--espresso);
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    aspect-ratio: 736/920;
+    width: 100%;
+    object-fit: contain;
+    height: auto;
+}
+
+.section-padding {
+    padding: 100px 9%;
+}
+
+.small-heading {
+    color: var(--dusty-rose);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+}
+
+h2 span,
+h1 span {
+    color: var(--dusty-rose);
+    font-style: italic;
+}
+
+
+/* --------------------------------
+   2. NAVIGATION BAR
+----------------------------------- */
+
+header {
+    background-color: var(--cream);
+    padding: 0 9%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(59, 41, 36, 0.08);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo,
+.footer-logo {
+    color: var(--espresso);
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--cocoa);
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--dusty-rose);
+}
+
+.nav-button {
+    background-color: var(--espresso);
+    color: var(--cream);
+    padding: 12px 22px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: var(--cocoa);
+}
+
+
+/* --------------------------------
+   3. BUTTONS
+----------------------------------- */
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 14px 25px;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.primary-button {
+    background-color: var(--espresso);
+    color: var(--cream);
+}
+
+.primary-button:hover {
+    background-color: var(--cocoa);
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    color: var(--espresso);
+    border: 1px solid var(--cocoa);
+}
+
+.secondary-button:hover {
+    background-color: var(--beige);
+}
+
+
+/* --------------------------------
+   4. HERO SECTION
+----------------------------------- */
+
+.hero {
+    min-height: 620px;
+    padding: 80px 9%;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 470px;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-image img {
+    height: 480px;
+    border-radius: 2px;
+    object-position: center;
+}
+
+
+/* --------------------------------
+   5. ABOUT SECTION
+----------------------------------- */
+
+.about {
+    background-color: var(--beige);
+    display: grid;
+    grid-template-columns: 0.9fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.about-image img {
+    height: 430px;
+}
+
+.about-content p:not(.small-heading) {
+    margin-top: 20px;
+    font-size: 14px;
+    max-width: 490px;
+}
+
+
+/* --------------------------------
+   6. CAKE COLLECTION
+----------------------------------- */
+
+.cakes {
+    background-color: var(--cream);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading > p:last-child {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.cake-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+.cake-card {
+    background-color: #FFFFFF;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cake-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(59, 41, 36, 0.09);
+}
+
+.cake-card img {
+    height: 260px;
+}
+
+.cake-info {
+    padding: 20px;
+}
+
+.cake-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.cake-info p {
+    font-size: 13px;
+    color: var(--cocoa);
+}
+
+.collection-note {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 14px;
+}
+
+.price-note {
+    text-align: center;
+    margin-top: 8px;
+    color: var(--dusty-rose);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* --------------------------------
+   7. CUSTOM CAKES
+----------------------------------- */
+
+.custom-section {
+    background-color: var(--beige);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.custom-content p:not(.small-heading) {
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.custom-content .primary-button {
+    margin-top: 12px;
+}
+
+.custom-image img {
+    height: 440px;
+}
+
+
+/* --------------------------------
+   8. ORDERING INFORMATION
+----------------------------------- */
+
+.ordering {
+    background-color: var(--cream);
+}
+
+.ordering-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.order-card {
+    padding: 30px 23px;
+    border: 1px solid var(--beige);
+    transition: 0.3s ease;
+}
+
+.order-card:hover {
+    background-color: var(--beige);
+}
+
+.order-number {
+    color: var(--dusty-rose);
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.order-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.order-card p {
+    font-size: 13px;
+}
+
+
+/* --------------------------------
+   9. CONTACT SECTION
+----------------------------------- */
+
+.contact {
+    background-color: var(--espresso);
+    color: var(--cream);
+    text-align: center;
+}
+
+.contact .small-heading {
+    color: var(--dusty-rose);
+}
+
+.contact h2 {
+    color: var(--cream);
+    font-size: clamp(38px, 5vw, 55px);
+}
+
+.contact h2 span {
+    color: var(--dusty-rose);
+}
+
+.contact > p:not(.small-heading) {
+    max-width: 520px;
+    margin: 22px auto;
+    font-size: 14px;
+    color: var(--beige);
+}
+
+.contact .primary-button {
+    background-color: var(--beige);
+    color: var(--espresso);
+    margin-top: 10px;
+}
+
+.contact .primary-button:hover {
+    background-color: var(--dusty-rose);
+}
+
+.contact .location-text {
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+
+/* --------------------------------
+   10. FOOTER
+----------------------------------- */
+
+footer {
+    padding: 40px 9%;
+    background-color: var(--cream);
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: var(--cocoa);
+    opacity: 0.7;
+}
+
+
+/* --------------------------------
+   11. TABLET RESPONSIVENESS
+----------------------------------- */
+
+@media (max-width: 1000px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 35px;
+    }
+
+    .about,
+    .custom-section {
+        gap: 40px;
+    }
+
+    .ordering-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* --------------------------------
+   12. MOBILE RESPONSIVENESS
+----------------------------------- */
+
+@media (max-width: 700px) {
+
+    .section-padding {
+        padding: 70px 7%;
+    }
+
+    header {
+        padding: 0 7%;
+    }
+
+    .navbar {
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        order: 3;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+        grid-template-columns: 1fr;
+        gap: 35px;
+        min-height: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .about,
+    .custom-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image img,
+    .custom-image img {
+        height: auto;
+        width: 100%;
+        max-width: 350px;
+        object-fit: contain;
+        border-radius: 12 px;
+    }
+
+    .cake-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .cake-card img {
+        height: 190px;
+    }
+
+    .cake-info {
+        padding: 13px;
+    }
+
+    .cake-info h3 {
+        font-size: 18px;
+    }
+
+    .cake-info p {
+        font-size: 12px;
+    }
+
+    .ordering-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .order-card {
+        padding: 22px 15px;
+    }
+
+    .order-card h3 {
+        font-size: 18px;
+    }
+
+    .order-card p {
+        font-size: 12px;
+    }
+
+    .contact h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* --------------------------------
+   13. SMALL MOBILE SCREENS
+----------------------------------- */
+
+@media (max-width: 400px) {
+
+    .cake-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ordering-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+}
